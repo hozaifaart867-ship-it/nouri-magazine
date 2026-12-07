@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf1">
+  <meta name="description" content="نوري — قصتنا، خيالنا، عالمنا. اكتشف أعداد المجلة والقصص المصورة والرسومات والألعاب.">
+  <title>نوري | قصتنا. خيالنا. عالمنا.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800;900&family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> أهلاً بك في عالم نوري — قصتنا. خيالنا. عالمنا. <span class="sparkle">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="العودة للرئيسية"><img src="assets/nory-logo.png" alt="شعار نوري"><span>نوري</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#issues">أعداد المجلة</a><a href="#stories">قصص مصورة</a><a href="#gallery">معرض نوري</a><a href="#game">العب معنا</a><a href="#about">عن نوري</a>
+    </nav>
+    <button class="login-button" id="openLogin"><span>✦</span> دخول القرّاء</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shapes shape-a"></div><div class="hero-shapes shape-b"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> مجلة عربية مستقلة</div>
+        <h1>قصتنا.<br><em>خيالنا.</em><br>عالمنا.</h1>
+        <p class="hero-lead">افتح باب الحكاية، واكتشف عالماً مليئاً بالشخصيات والمغامرات والأفكار الممتعة.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#issues">اكتشف أعداد المجلة <span>←</span></a><a class="text-link" href="#stories">ادخل عالم القصص <span>↙</span></a></div>
+        <div class="hero-note"><span class="note-star">★</span><span>كل عدد حكاية جديدة، وكل حكاية عالم كامل.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-sticker sticker-one">أهلاً!</div><div class="hero-sticker sticker-two">يلا نكتشف؟</div>
+        <div class="hero-blob"></div><img class="hero-character" src="assets/nory-hero-character.png" alt="شخصية نوري بقميصها البرتقالي ونجمتها الصفراء">
+        <div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">✧</div>
+      </div>
+      <div class="hero-bottom-label"><span>من السودان</span><span class="label-line"></span><span>إلى كل العالم</span></div>
+    </section>
+
+    <section class="ticker" aria-label="رسالة نوري"><div>قصص • مغامرات • معرفة • خيال • إبداع • قصص • مغامرات • معرفة • خيال • إبداع •</div></section>
+
+    <section class="section issues-section" id="issues">
+      <div class="section-heading"><div><span class="section-kicker">مكتبة نوري</span><h2>أعداد تستحق الاكتشاف<span class="heading-dot">.</span></h2><p>تصفّح أعداد المجلة، وافتح العدد الذي ينادي فضولك.</p></div><div class="heading-doodle">✳</div></div>
+      <div class="issue-grid">
+        <article class="issue-card featured-issue"><a class="cover-wrap" href="magazines/nory-issue-14.pdf" target="_blank" rel="noopener"><img src="assets/issue-14-cover.png" alt="غلاف العدد الرابع عشر من مجلة نوري"><span class="cover-open">افتح العدد ↗</span></a><div class="issue-info"><div class="issue-meta"><span>العدد 14</span><span class="status-pill">متاح للقراءة</span></div><h3>مع بريد و تسالي</h3><p>عدد صيفي من عالم نوري، مليء بالقصص والمسابقات والهدايا.</p><div class="issue-actions"><a class="button button-orange" href="magazines/nory-issue-14.pdf" target="_blank" rel="noopener">اقرأ العدد PDF</a><a class="download-link" href="magazines/nory-issue-14.pdf" download>تحميل ↓</a></div></div></article>
+        <article class="issue-card"><a class="cover-wrap" href="magazines/nory-issue-12.pdf" target="_blank" rel="noopener"><img src="assets/issue-12-cover.png" alt="غلاف العدد الثاني عشر من مجلة نوري"><span class="cover-open">افتح العدد ↗</span></a><div class="issue-info"><div class="issue-meta"><span>العدد 12</span><span class="status-pill">من الأرشيف</span></div><h3>مغامرة في الفضاء</h3><p>رحلة بين النجوم والكواكب مع أبطال نوري.</p><div class="issue-actions"><a class="button button-orange" href="magazines/nory-issue-12.pdf" target="_blank" rel="noopener">اقرأ العدد PDF</a><a class="download-link" href="magazines/nory-issue-12.pdf" download>تحميل ↓</a></div></div></article>
+        <div class="archive-card"><div class="archive-icon">▤</div><span class="section-kicker">الأرشيف يكبر</span><h3>حكايات أخرى<br>في الطريق!</h3><p>سنضيف بقية أعداد نوري هنا تباعاً.</p><a href="mailto:noryfriend@gmail.com?subject=أعداد%20مجلة%20نوري" class="archive-link">اسألنا عن الأعداد <span>←</span></a><div class="archive-stars">✦　✧　✦</div></div>
+      </div>
+    </section>
+
+    <section class="section stories-section" id="stories">
+      <div class="section-heading"><div><span class="section-kicker">اقرأ وشاهد</span><h2>القصص المصوّرة<span class="heading-dot">.</span></h2><p>لقطات من حكايات نوري المصوّرة — اضغط على الصفحة لمشاهدتها بحجم أكبر.</p></div><span class="comic-burst">POW!</span></div>
+      <div class="comic-feature"><button class="comic-image-button" id="openComic" aria-label="تكبير صفحة القصة المصورة"><img src="assets/comic-nature.png" alt="صفحة قصة مصورة بعنوان إحساس الطبيعة"></button><div class="comic-copy"><span class="comic-label">من عالم نوري</span><h3>إحساس الطبيعة</h3><p>قصة مصوّرة من صفحات المجلة، بحوارات خفيفة وشخصيات قريبة من القرّاء.</p><button class="button button-dark" id="readComic">شاهد الصفحة كاملة <span>↗</span></button><div class="comic-caption">اقرأها، تأملها، وشاركنا رأيك!</div></div></div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading"><div><span class="section-kicker">شخصياتنا وألواننا</span><h2>معرض نوري<span class="heading-dot">.</span></h2><p>نوري في أكثر من مزاج، وأكثر من مغامرة.</p></div><div class="gallery-star">✷</div></div>
+      <div class="gallery-grid"><button class="gallery-tile expression-tile" id="openExpressions"><img src="assets/nory-expressions.png" alt="مجموعة تعبيرات شخصية نوري"><span>تعبيرات نوري <b>↗</b></span></button><button class="gallery-tile strong-tile" id="openCharacter"><img src="assets/nory-hero-character.png" alt="رسم شخصية نوري"><span>نوري — بطل الحكاية <b>↗</b></span></button><div class="gallery-quote"><span>★</span><p>الخيال يبدأ<br>بفكرة صغيرة.</p><small>— عالم نوري</small></div></div>
+    </section>
+
+    <section class="game-section" id="game"><div class="game-inner"><div class="game-copy"><span class="section-kicker">استراحة مرحة</span><h2>ساعد نوري<br>في جمع النجوم!</h2><p>لديك 20 ثانية. اضغط النجوم التي تظهر في الساحة واجمع أكبر عدد ممكن.</p><div class="game-instructions"><span>★</span> اضغط على النجمة قبل أن تختفي</div></div><div class="game-board"><div class="game-top"><span>تحدي النجوم</span><span>الوقت <b id="timeLeft">20</b></span><span>النقاط <b id="score">0</b></span></div><div class="game-play-area" id="gameArea"><div class="game-intro" id="gameIntro"><div class="big-star">★</div><strong>جاهز للتحدي؟</strong><span>ابدأ اللعب واجمع النجوم!</span><button class="button button-orange" id="startGame">ابدأ اللعبة</button></div><button class="target-star" id="targetStar" aria-label="اجمع النجمة">★</button></div><div class="game-bottom"><span id="gameMessage">نوري يشجعك!</span><button class="reset-game" id="resetGame">إعادة ↻</button></div></div></div></section>
+
+    <section class="section about-section" id="about"><div class="about-art"><img src="assets/nory-brand.png" alt="شعار نوري وعبارة قصتنا خيالنا عالمنا"></div><div class="about-copy"><span class="section-kicker">من نحن؟</span><h2>نوري مساحة<br>للخيال والإبداع<span class="heading-dot">.</span></h2><p>نوري مجلة عربية مستقلة تصنع عالماً من القصص والرسومات والتسلية والمعرفة. نؤمن أن الحكاية الجميلة تستطيع أن تجمع القرّاء وتفتح لهم أبواباً جديدة للخيال.</p><p class="about-motto">قصتنا. خيالنا. عالمنا.</p><a href="mailto:noryfriend@gmail.com" class="button button-dark">تعرّف علينا أكثر <span>←</span></a></div></section>
+
+    <section class="contact-section" id="contact"><div class="contact-inner"><div class="contact-copy"><span class="section-kicker">بابنا مفتوح</span><h2>عندك فكرة؟<br>خلينا نسمعها!</h2><p>رسالة، اقتراح، مشاركة أو حتى تحية — يسعدنا التواصل معك.</p><div class="contact-email"><span>✉</span><a href="mailto:noryfriend@gmail.com">noryfriend@gmail.com</a></div></div><form class="contact-form" id="contactForm"><label for="senderName">اسمك</label><input id="senderName" name="name" placeholder="اكتب اسمك" required><label for="senderEmail">بريدك الإلكتروني</label><input id="senderEmail" name="email" type="email" placeholder="name@example.com" required><label for="senderMessage">رسالتك</label><textarea id="senderMessage" name="message" rows="4" placeholder="اكتب رسالتك هنا..." required></textarea><button class="button button-dark" type="submit">إرسال عبر البريد <span>↗</span></button><small>سيُفتح تطبيق البريد لديك لإرسال الرسالة إلى فريق نوري.</small></form></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#home"><img src="assets/nory-logo.png" alt=""><span>نوري</span></a><p>قصتنا. خيالنا. عالمنا.</p><div class="social-links"><a href="https://www.instagram.com/nory_magazine/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/profile.php?id=61555225294145" target="_blank" rel="noopener">Facebook ↗</a><a href="mailto:noryfriend@gmail.com">البريد الإلكتروني ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> Nory Magazine</span><span>صُنع بحبّ للقصص والخيال.</span><a href="#home">العودة للأعلى ↑</a></div></footer>
+
+  <div class="modal" id="imageModal" aria-hidden="true"><div class="modal-backdrop" data-close="true"></div><div class="modal-content"><button class="modal-close" data-close="true" aria-label="إغلاق">×</button><img id="modalImage" src="" alt="عرض مكبّر"></div></div>
+  <div class="modal" id="loginModal" aria-hidden="true"><div class="modal-backdrop" data-close="true"></div><div class="login-dialog"><button class="modal-close" data-close="true" aria-label="إغلاق">×</button><div class="login-mark">✦</div><h2>أهلاً بك في عالم نوري</h2><p>قريباً ستتمكن من تسجيل الدخول وحفظ قراءاتك ومفضلاتك.</p><button class="google-login" id="googleLogin"><span class="google-g">G</span> المتابعة باستخدام Google</button><small id="authNotice">تسجيل Google يحتاج ربط المشروع بخدمة Firebase أولاً.</small></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
